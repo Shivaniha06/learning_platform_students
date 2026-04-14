@@ -1,0 +1,35 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "full-stack",
+      "description": "Full Stack Development",
+      "imageUrl": "https://picsum.photos/seed/fsd1/600/400",
+      "imageHint": "coding computer"
+    },
+    {
+      "id": "data-science",
+      "description": "Data Science",
+      "imageUrl": "https://picsum.photos/seed/ds1/600/400",
+      "imageHint": "data analysis"
+    },
+    {
+      "id": "ai-ml",
+      "description": "AI and Machine Learning",
+      "imageUrl": "https://picsum.photos/seed/aiml1/600/400",
+      "imageHint": "artificial intelligence"
+    },
+    {
+      "id": "web-dev",
+      "description": "Web Development",
+      "imageUrl": "https://picsum.photos/seed/web1/600/400",
+      "imageHint": "web design"
+    },
+    {
+      "id": "user-avatar",
+      "description": "User Avatar",
+      "imageUrl": "https://picsum.photos/seed/user1/200/200",
+      "imageHint": "person portrait"
+    }
+  ]
+}
